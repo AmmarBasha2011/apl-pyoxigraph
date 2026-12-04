@@ -1,0 +1,20 @@
+{
+  "name": "pyoxigraph",
+  "package": "pyoxigraph",
+  "version": "1.0.0",
+  "title": "مكتبة pyoxigraph — مكتبة pyoxigraph للغة APL للغة APL",
+  "description": "مكتبة pyoxigraph للغة APL. كلمات عربية للغة APL تلف حزمة pyoxigraph.",
+  "entry": "pyoxigraph_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pyoxigraph"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pyoxigraph"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pyoxigraph"
+}
