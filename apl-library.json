@@ -3,7 +3,7 @@
  "package": "pyoxigraph",
  "version": "1.0.0",
  "title": "مكتبة pyoxigraph للغة APL",
- "description": "مكتبة pyoxigraph للغة APL. كلمات عربية للغة APL تلف حزمة pyoxigraph.",
+ "description": "قاعدة بيانات SPARQL ومعالجة RDF بأسماء عربية: الرسوم والاستعلامات.",
  "entry": "pyoxigraph_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
